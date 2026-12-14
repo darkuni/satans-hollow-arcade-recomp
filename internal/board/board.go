@@ -38,7 +38,6 @@ const (
 	W, H       = 512, 480
 )
 
-
 // Board is the whole machine.
 type Board struct {
 	cpu, snd *z80.CPU
@@ -337,7 +336,6 @@ func (b *Board) RunField() {
 	b.render()
 	b.Frames++
 }
-
 
 // Palette is the current palette.
 func (b *Board) Palette() *[256]color.RGBA {
